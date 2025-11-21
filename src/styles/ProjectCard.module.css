@@ -1,0 +1,12 @@
+.card {
+background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+border-radius: 12px; padding: 1.1rem; min-height: 160px; display: flex; flex-direction: column; gap: 0.7rem;
+border: 1px solid rgba(255,255,255,0.03);
+}
+.header { display:flex; align-items:center; gap:0.6rem; }
+.badge { font-size: 0.75rem; padding: 0.25rem 0.5rem; border-radius: 8px; background: rgba(99,102,241,0.12); color: #c7c9ff; }
+.title { margin: 0; font-size: 1.05rem; }
+.desc { color: var(--muted); margin: 0; flex: 1; }
+.tagRow { display:flex; gap:0.4rem; flex-wrap:wrap; }
+.tag { font-size: 0.75rem; padding: 0.18rem 0.45rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.04); }
+.link { text-decoration: none; align-self:flex-start; margin-top: 0.5rem; font-weight:600; }
